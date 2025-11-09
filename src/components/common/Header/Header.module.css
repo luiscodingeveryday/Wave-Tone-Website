@@ -1,0 +1,158 @@
+/* src/components/common/Header/Header.module.css */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-sm);
+  z-index: 1000;
+  padding: var(--spacing-md) 0;
+}
+
+.navContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  width: 100%;
+  padding: 0 1rem; /* Agregado padding lateral */
+}
+
+.logo {
+  display: flex;
+  align-items: baseline;
+  flex-shrink: 0; /* Evita que el logo se comprima */
+}
+
+.logoText {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.logoSubtext {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-light);
+  margin-left: var(--spacing-xs);
+}
+
+/* Navegación para escritorio */
+.navDesktop {
+  display: flex;
+  gap: var(--spacing-lg);
+}
+
+.navLink {
+  color: var(--color-text);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+  white-space: nowrap; /* Evita que los enlaces se rompan */
+}
+
+.navLink:hover {
+  color: var(--color-primary);
+}
+
+.actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  flex-shrink: 0; /* Evita que los botones se compriman */
+}
+
+/* Botón de menú móvil */
+.menuToggle {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 24px;
+  height: 18px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+  position: relative;
+  flex-shrink: 0; /* Evita que el botón se comprima */
+}
+
+.menuIcon {
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-text);
+  display: block;
+  transform-origin: center;
+}
+
+/* Navegación móvil - inicialmente oculta */
+.navMobile {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  flex-direction: column;
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow-md);
+  gap: var(--spacing-md);
+  z-index: 100;
+  overflow: hidden; /* Para las animaciones */
+}
+
+.navOpen {
+  display: flex;
+}
+
+.mobileActions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+}
+
+/* Media queries para móvil */
+@media (max-width: 768px) {
+  .navContainer {
+    padding: 0 1rem; /* Asegura padding en móvil */
+  }
+  
+  .navDesktop {
+    display: none;
+  }
+  
+  .actions {
+    display: none;
+  }
+  
+  .menuToggle {
+    display: flex;
+  }
+  
+  /* El navMobile se maneja via JavaScript/Framer Motion */
+}
+
+/* Media queries para pantallas muy pequeñas */
+@media (max-width: 480px) {
+  .navContainer {
+    padding: 0 0.75rem;
+  }
+  
+  .logoText {
+    font-size: var(--font-size-xl); /* Reduce el tamaño del logo si es necesario */
+  }
+  
+  .logoSubtext {
+    font-size: var(--font-size-xs);
+  }
+}
+
+/* Ajustes adicionales para el container global */
+@media (max-width: 768px) {
+  .header .container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}

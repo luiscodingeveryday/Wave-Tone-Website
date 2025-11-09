@@ -15,7 +15,7 @@ html {
 body {
   font-family: var(--font-family);
   color: var(--color-text);
-  background-color: var(--color-background);
+  background-color: var(--color-background-alt);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -36,6 +36,6 @@ button {
 }
 
 /* Importar variables y sistema de grid */
-@import './variables.css';
-@import './grid.css';
-@import './components.css';
+@import "../styles/variables.css";
+@import "../styles/grid.css";
+@import "../styles/components.css";

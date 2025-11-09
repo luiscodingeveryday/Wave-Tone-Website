@@ -1,0 +1,72 @@
+/* src/components/common/Footer/Footer.module.css */
+.footer {
+  background-color: var(--color-text);
+  color: white;
+  padding: var(--spacing-3xl) 0 var(--spacing-lg);
+}
+
+.footerBrand {
+  margin-bottom: var(--spacing-lg);
+}
+
+.logo {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: var(--spacing-md);
+}
+
+.logoText {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.logoSubtext {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-light);
+  margin-left: var(--spacing-xs);
+}
+
+.brandDesc {
+  color: var(--color-text-light);
+  line-height: 1.6;
+}
+
+.footerLinks {
+  margin-bottom: var(--spacing-lg);
+}
+
+.linksTitle {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  margin-bottom: var(--spacing-md);
+  color: white;
+}
+
+.linksList {
+  list-style: none;
+}
+
+.link {
+  color: var(--color-text-light);
+  text-decoration: none;
+  display: block;
+  padding: var(--spacing-xs) 0;
+  transition: color 0.2s ease;
+}
+
+.link:hover {
+  color: white;
+}
+
+.footerBottom {
+  margin-top: var(--spacing-2xl);
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+}
+
+.copyright {
+  color: var(--color-text-light);
+  font-size: var(--font-size-sm);
+}
